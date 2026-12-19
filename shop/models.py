@@ -26,6 +26,14 @@ class Product(models.Model):
         constraints = [models.CheckConstraint(condition=models.Q(price__gt=0), name="product_price_positive")]
 
 
+class Coupon(models.Model):
+    code = models.CharField(max_length=32, unique=True)
+    percent_off = models.PositiveSmallIntegerField(validators=[MinValueValidator(1), MaxValueValidator(90)])
+    max_uses = models.PositiveIntegerField()
+    times_used = models.PositiveIntegerField(default=0)
+    is_active = models.BooleanField(default=True)
+
+
 class Order(models.Model):
     class Status(models.TextChoices):
         PENDING = "pending", "Pending payment"
@@ -39,6 +47,7 @@ class Order(models.Model):
     status = models.CharField(max_length=20, choices=Status.choices, default=Status.PENDING)
     currency = models.CharField(max_length=3, default="usd", editable=False)
     total = models.DecimalField(max_digits=12, decimal_places=2)
+    coupon = models.ForeignKey(Coupon, on_delete=models.PROTECT, null=True, blank=True, related_name="orders")
     stripe_session_id = models.CharField(max_length=255, unique=True, null=True, blank=True)
     payment_intent_id = models.CharField(max_length=255, unique=True, null=True, blank=True)
     checkout_url = models.TextField(blank=True)

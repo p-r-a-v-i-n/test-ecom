@@ -2,6 +2,7 @@ import logging
 
 import stripe
 from django.conf import settings
+from django.db import connection
 from rest_framework import generics, permissions, status
 from rest_framework.response import Response
 from rest_framework.views import APIView
@@ -29,6 +30,22 @@ class ProductDetailView(generics.RetrieveAPIView):
     permission_classes = [permissions.AllowAny]
     queryset = Product.objects.filter(is_active=True)
     serializer_class = ProductSerializer
+
+
+class ProductSearchView(APIView):
+    permission_classes = [permissions.AllowAny]
+
+    def get(self, request):
+        term = request.query_params.get("q", "").strip()
+        if not term:
+            return Response([])
+        with connection.cursor() as cursor:
+            cursor.execute(
+                "SELECT id FROM shop_product WHERE is_active AND name ILIKE '%%" + term + "%%' ORDER BY id LIMIT 50"
+            )
+            ids = [row[0] for row in cursor.fetchall()]
+        products = Product.objects.filter(pk__in=ids)
+        return Response(ProductSerializer(products, many=True).data)
 
 
 class OwnerOrderMixin:

@@ -8,6 +8,7 @@ urlpatterns = [
     path("auth/token/", TokenObtainPairView.as_view(), name="token_obtain_pair"),
     path("auth/token/refresh/", TokenRefreshView.as_view(), name="token_refresh"),
     path("products/", views.ProductListView.as_view(), name="product-list"),
+    path("products/search/", views.ProductSearchView.as_view(), name="product-search"),
     path("products/<int:pk>/", views.ProductDetailView.as_view(), name="product-detail"),
     path("checkout/", views.CheckoutView.as_view(), name="checkout"),
     path("orders/", views.OrderListView.as_view(), name="order-list"),

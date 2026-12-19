@@ -41,6 +41,7 @@ class CheckoutItemSerializer(serializers.Serializer):
 
 class CheckoutSerializer(serializers.Serializer):
     items = CheckoutItemSerializer(many=True, allow_empty=False, max_length=100)
+    coupon = serializers.CharField(required=False, allow_blank=True, max_length=32)
 
     def validate_items(self, items):
         ids = [item["product_id"] for item in items]
