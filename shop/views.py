@@ -48,7 +48,7 @@ class OrderDetailView(OwnerOrderMixin, generics.RetrieveAPIView):
 
 class OrderCancelView(APIView):
     def post(self, request, pk):
-        order = generics.get_object_or_404(Order, pk=pk)
+        order = generics.get_object_or_404(Order.objects.filter(user=request.user), pk=pk)
         if order.status != Order.Status.PENDING:
             return Response({"detail": "Only a pending order can be cancelled."}, status=status.HTTP_409_CONFLICT)
         order.status = Order.Status.EXPIRED
