@@ -7,7 +7,7 @@ from django.conf import settings
 from django.db import transaction
 from rest_framework.exceptions import ValidationError
 
-from .models import Notification, Order, OrderItem, Product, StripeEvent
+from .models import Coupon, Notification, Order, OrderItem, Product, StripeEvent
 from .notifications import schedule_notification
 
 logger = logging.getLogger(__name__)
@@ -25,8 +25,20 @@ class CheckoutUnavailable(Exception):
         super().__init__("Payment provider unavailable")
 
 
+def redeem_coupon(code):
+    """Return the active coupon for ``code`` and count one use of it."""
+    coupon = Coupon.objects.filter(code__iexact=code, is_active=True).first()
+    if coupon is None:
+        raise ValidationError({"coupon": "This coupon is not valid."})
+    if coupon.times_used >= coupon.max_uses:
+        raise ValidationError({"coupon": "This coupon has been used up."})
+    coupon.times_used += 1
+    coupon.save(update_fields=["times_used"])
+    return coupon
+
+
 @transaction.atomic
-def create_pending_order(user, items):
+def create_pending_order(user, items, coupon=None):
     # Lock catalog rows while taking the immutable purchase snapshot.
     products = {
         product.pk: product
@@ -40,10 +52,12 @@ def create_pending_order(user, items):
         (products[item["product_id"]].price * item["quantity"] for item in items),
         Decimal("0.00"),
     )
+    if coupon:
+        total = (total * (100 - coupon.percent_off) / 100).quantize(Decimal("0.01"))
     # This initial flow uses USD (two decimal places) and Stripe's USD limits.
     if total < Decimal("0.50") or total > Decimal("999999.99"):
         raise ValidationError({"items": "Order total must be between USD 0.50 and USD 999999.99."})
-    order = Order.objects.create(user=user, total=total)
+    order = Order.objects.create(user=user, total=total, coupon=coupon)
     OrderItem.objects.bulk_create([
         OrderItem(
             order=order,
@@ -59,9 +73,24 @@ def create_pending_order(user, items):
     return order
 
 
-def create_checkout(user, items):
+def _line_items(order):
+    return [
+        {
+            "price_data": {
+                "currency": order.currency,
+                "unit_amount": int(item.unit_price * 100),
+                "product_data": {"name": item.product_name},
+            },
+            "quantity": item.quantity,
+        }
+        for item in order.items.all()
+    ]
+
+
+def create_checkout(user, items, coupon_code):
+    coupon = redeem_coupon(coupon_code) if coupon_code else None
     # Commit first, so an early webhook can find the order via Stripe metadata.
-    order = create_pending_order(user, items)
+    order = create_pending_order(user, items, coupon)
     client = stripe.StripeClient(settings.STRIPE_SECRET_KEY, max_network_retries=2)
     try:
         session = client.v1.checkout.sessions.create(
@@ -72,17 +101,7 @@ def create_checkout(user, items):
                 "success_url": settings.STRIPE_SUCCESS_URL,
                 "cancel_url": settings.STRIPE_CANCEL_URL,
                 "customer_email": user.email,
-                "line_items": [
-                    {
-                        "price_data": {
-                            "currency": order.currency,
-                            "unit_amount": int(item.unit_price * 100),
-                            "product_data": {"name": item.product_name},
-                        },
-                        "quantity": item.quantity,
-                    }
-                    for item in order.items.all()
-                ],
+                "line_items": _line_items(order),
             },
             options={"idempotency_key": f"checkout-{order.pk}"},
         )
