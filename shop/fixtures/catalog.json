@@ -1,0 +1,2942 @@
+[
+  {
+    "sku": "SKU-00001",
+    "name": "Deluxe Notebook 14 001",
+    "category": "laptop",
+    "price": "811.00",
+    "description": "Deluxe Notebook 14 001 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00002",
+    "name": "Pocket Reader's Edition 002",
+    "category": "book",
+    "price": "195.95",
+    "description": "Pocket Reader's Edition 002 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00003",
+    "name": "Classic Charging Cable 003",
+    "category": "accessory",
+    "price": "1042.49",
+    "description": "Classic Charging Cable 003 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00004",
+    "name": "Compact Reader's Edition 004",
+    "category": "book",
+    "price": "891.99",
+    "description": "Compact Reader's Edition 004 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00005",
+    "name": "Everyday Reader's Edition 005",
+    "category": "book",
+    "price": "188.25",
+    "description": "Everyday Reader's Edition 005 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00006",
+    "name": "Classic Handset 006",
+    "category": "phone",
+    "price": "1696.25",
+    "description": "Classic Handset 006 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00007",
+    "name": "Everyday Reader's Edition 007",
+    "category": "book",
+    "price": "1294.25",
+    "description": "Everyday Reader's Edition 007 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00008",
+    "name": "Studio Reader's Edition 008",
+    "category": "book",
+    "price": "1202.99",
+    "description": "Studio Reader's Edition 008 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00009",
+    "name": "Everyday Reader's Edition 009",
+    "category": "book",
+    "price": "98.25",
+    "description": "Everyday Reader's Edition 009 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00010",
+    "name": "Field Desk 010",
+    "category": "table",
+    "price": "861.49",
+    "description": "Field Desk 010 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00011",
+    "name": "Compact Charging Cable 011",
+    "category": "accessory",
+    "price": "1172.95",
+    "description": "Compact Charging Cable 011 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00012",
+    "name": "Travel Charging Cable 012",
+    "category": "accessory",
+    "price": "373.00",
+    "description": "Travel Charging Cable 012 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00013",
+    "name": "Studio Charging Cable 013",
+    "category": "accessory",
+    "price": "1311.49",
+    "description": "Studio Charging Cable 013 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00014",
+    "name": "Compact Notebook 14 014",
+    "category": "laptop",
+    "price": "1124.00",
+    "description": "Compact Notebook 14 014 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00015",
+    "name": "Classic Charging Cable 015",
+    "category": "accessory",
+    "price": "1270.49",
+    "description": "Classic Charging Cable 015 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00016",
+    "name": "Travel Handset 016",
+    "category": "phone",
+    "price": "1091.99",
+    "description": "Travel Handset 016 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00017",
+    "name": "Modern Notebook 14 017",
+    "category": "laptop",
+    "price": "1202.99",
+    "description": "Modern Notebook 14 017 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00018",
+    "name": "Field Notebook 14 018",
+    "category": "laptop",
+    "price": "511.49",
+    "description": "Field Notebook 14 018 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00019",
+    "name": "Everyday Gift Card 019",
+    "category": "other",
+    "price": "170.25",
+    "description": "Everyday Gift Card 019 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00020",
+    "name": "Pocket Notebook 14 020",
+    "category": "laptop",
+    "price": "1016.95",
+    "description": "Pocket Notebook 14 020 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00021",
+    "name": "Modern Gift Card 021",
+    "category": "other",
+    "price": "592.25",
+    "description": "Modern Gift Card 021 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00022",
+    "name": "Compact Reader's Edition 022",
+    "category": "book",
+    "price": "1051.99",
+    "description": "Compact Reader's Edition 022 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00023",
+    "name": "Heritage Desk 023",
+    "category": "table",
+    "price": "314.99",
+    "description": "Heritage Desk 023 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00024",
+    "name": "Classic Handset 024",
+    "category": "phone",
+    "price": "1371.00",
+    "description": "Classic Handset 024 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00025",
+    "name": "Studio Charging Cable 025",
+    "category": "accessory",
+    "price": "1619.95",
+    "description": "Studio Charging Cable 025 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00026",
+    "name": "Urban Notebook 14 026",
+    "category": "laptop",
+    "price": "720.25",
+    "description": "Urban Notebook 14 026 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00027",
+    "name": "Studio Handset 027",
+    "category": "phone",
+    "price": "1635.99",
+    "description": "Studio Handset 027 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00028",
+    "name": "Compact Reader's Edition 028",
+    "category": "book",
+    "price": "555.99",
+    "description": "Compact Reader's Edition 028 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00029",
+    "name": "Travel Gift Card 029",
+    "category": "other",
+    "price": "136.00",
+    "description": "Travel Gift Card 029 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00030",
+    "name": "Urban Gift Card 030",
+    "category": "other",
+    "price": "637.25",
+    "description": "Urban Gift Card 030 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00031",
+    "name": "Modern Gift Card 031",
+    "category": "other",
+    "price": "585.99",
+    "description": "Modern Gift Card 031 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00032",
+    "name": "Heritage Gift Card 032",
+    "category": "other",
+    "price": "49.99",
+    "description": "Heritage Gift Card 032 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00033",
+    "name": "Deluxe Notebook 14 033",
+    "category": "laptop",
+    "price": "1254.00",
+    "description": "Deluxe Notebook 14 033 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00034",
+    "name": "Classic Handset 034",
+    "category": "phone",
+    "price": "449.95",
+    "description": "Classic Handset 034 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00035",
+    "name": "Urban Desk 035",
+    "category": "table",
+    "price": "510.99",
+    "description": "Urban Desk 035 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00036",
+    "name": "Modern Handset 036",
+    "category": "phone",
+    "price": "168.49",
+    "description": "Modern Handset 036 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00037",
+    "name": "Lightweight Handset 037",
+    "category": "phone",
+    "price": "1128.95",
+    "description": "Lightweight Handset 037 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00038",
+    "name": "Lightweight Desk 038",
+    "category": "table",
+    "price": "1772.25",
+    "description": "Lightweight Desk 038 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00039",
+    "name": "Urban Notebook 14 039",
+    "category": "laptop",
+    "price": "853.95",
+    "description": "Urban Notebook 14 039 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00040",
+    "name": "Lightweight Gift Card 040",
+    "category": "other",
+    "price": "475.49",
+    "description": "Lightweight Gift Card 040 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00041",
+    "name": "Deluxe Reader's Edition 041",
+    "category": "book",
+    "price": "312.49",
+    "description": "Deluxe Reader's Edition 041 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00042",
+    "name": "Everyday Gift Card 042",
+    "category": "other",
+    "price": "27.99",
+    "description": "Everyday Gift Card 042 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00043",
+    "name": "Deluxe Charging Cable 043",
+    "category": "accessory",
+    "price": "541.95",
+    "description": "Deluxe Charging Cable 043 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00044",
+    "name": "Deluxe Reader's Edition 044",
+    "category": "book",
+    "price": "861.25",
+    "description": "Deluxe Reader's Edition 044 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00045",
+    "name": "Studio Notebook 14 045",
+    "category": "laptop",
+    "price": "1162.95",
+    "description": "Studio Notebook 14 045 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00046",
+    "name": "Urban Desk 046",
+    "category": "table",
+    "price": "1762.25",
+    "description": "Urban Desk 046 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00047",
+    "name": "Travel Charging Cable 047",
+    "category": "accessory",
+    "price": "1387.00",
+    "description": "Travel Charging Cable 047 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00048",
+    "name": "Travel Handset 048",
+    "category": "phone",
+    "price": "1637.25",
+    "description": "Travel Handset 048 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00049",
+    "name": "Lightweight Handset 049",
+    "category": "phone",
+    "price": "820.99",
+    "description": "Lightweight Handset 049 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00050",
+    "name": "Modern Reader's Edition 050",
+    "category": "book",
+    "price": "1302.99",
+    "description": "Modern Reader's Edition 050 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00051",
+    "name": "Everyday Reader's Edition 051",
+    "category": "book",
+    "price": "140.49",
+    "description": "Everyday Reader's Edition 051 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00052",
+    "name": "Deluxe Handset 052",
+    "category": "phone",
+    "price": "228.95",
+    "description": "Deluxe Handset 052 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00053",
+    "name": "Classic Charging Cable 053",
+    "category": "accessory",
+    "price": "212.00",
+    "description": "Classic Charging Cable 053 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00054",
+    "name": "Deluxe Charging Cable 054",
+    "category": "accessory",
+    "price": "1101.00",
+    "description": "Deluxe Charging Cable 054 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00055",
+    "name": "Studio Notebook 14 055",
+    "category": "laptop",
+    "price": "55.00",
+    "description": "Studio Notebook 14 055 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00056",
+    "name": "Studio Desk 056",
+    "category": "table",
+    "price": "773.49",
+    "description": "Studio Desk 056 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00057",
+    "name": "Field Gift Card 057",
+    "category": "other",
+    "price": "714.25",
+    "description": "Field Gift Card 057 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00058",
+    "name": "Modern Notebook 14 058",
+    "category": "laptop",
+    "price": "254.00",
+    "description": "Modern Notebook 14 058 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00059",
+    "name": "Modern Handset 059",
+    "category": "phone",
+    "price": "986.99",
+    "description": "Modern Handset 059 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00060",
+    "name": "Compact Notebook 14 060",
+    "category": "laptop",
+    "price": "298.00",
+    "description": "Compact Notebook 14 060 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00061",
+    "name": "Heritage Gift Card 061",
+    "category": "other",
+    "price": "1519.95",
+    "description": "Heritage Gift Card 061 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00062",
+    "name": "Urban Handset 062",
+    "category": "phone",
+    "price": "333.25",
+    "description": "Urban Handset 062 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00063",
+    "name": "Everyday Reader's Edition 063",
+    "category": "book",
+    "price": "1084.95",
+    "description": "Everyday Reader's Edition 063 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00064",
+    "name": "Urban Desk 064",
+    "category": "table",
+    "price": "1115.00",
+    "description": "Urban Desk 064 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00065",
+    "name": "Field Charging Cable 065",
+    "category": "accessory",
+    "price": "1319.00",
+    "description": "Field Charging Cable 065 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00066",
+    "name": "Field Gift Card 066",
+    "category": "other",
+    "price": "1064.95",
+    "description": "Field Gift Card 066 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00067",
+    "name": "Heritage Desk 067",
+    "category": "table",
+    "price": "1583.49",
+    "description": "Heritage Desk 067 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00068",
+    "name": "Pocket Charging Cable 068",
+    "category": "accessory",
+    "price": "1598.25",
+    "description": "Pocket Charging Cable 068 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00069",
+    "name": "Travel Notebook 14 069",
+    "category": "laptop",
+    "price": "459.25",
+    "description": "Travel Notebook 14 069 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00070",
+    "name": "Everyday Desk 070",
+    "category": "table",
+    "price": "1678.99",
+    "description": "Everyday Desk 070 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00071",
+    "name": "Everyday Gift Card 071",
+    "category": "other",
+    "price": "412.25",
+    "description": "Everyday Gift Card 071 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00072",
+    "name": "Heritage Handset 072",
+    "category": "phone",
+    "price": "1500.00",
+    "description": "Heritage Handset 072 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00073",
+    "name": "Field Reader's Edition 073",
+    "category": "book",
+    "price": "970.95",
+    "description": "Field Reader's Edition 073 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00074",
+    "name": "Urban Desk 074",
+    "category": "table",
+    "price": "1242.95",
+    "description": "Urban Desk 074 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00075",
+    "name": "Urban Handset 075",
+    "category": "phone",
+    "price": "718.95",
+    "description": "Urban Handset 075 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00076",
+    "name": "Everyday Reader's Edition 076",
+    "category": "book",
+    "price": "212.49",
+    "description": "Everyday Reader's Edition 076 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00077",
+    "name": "Everyday Handset 077",
+    "category": "phone",
+    "price": "694.49",
+    "description": "Everyday Handset 077 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00078",
+    "name": "Studio Handset 078",
+    "category": "phone",
+    "price": "1252.00",
+    "description": "Studio Handset 078 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00079",
+    "name": "Travel Handset 079",
+    "category": "phone",
+    "price": "707.00",
+    "description": "Travel Handset 079 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00080",
+    "name": "Compact Gift Card 080",
+    "category": "other",
+    "price": "798.49",
+    "description": "Compact Gift Card 080 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00081",
+    "name": "Deluxe Handset 081",
+    "category": "phone",
+    "price": "891.95",
+    "description": "Deluxe Handset 081 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00082",
+    "name": "Urban Reader's Edition 082",
+    "category": "book",
+    "price": "813.99",
+    "description": "Urban Reader's Edition 082 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00083",
+    "name": "Urban Handset 083",
+    "category": "phone",
+    "price": "176.49",
+    "description": "Urban Handset 083 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00084",
+    "name": "Deluxe Desk 084",
+    "category": "table",
+    "price": "59.49",
+    "description": "Deluxe Desk 084 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00085",
+    "name": "Modern Charging Cable 085",
+    "category": "accessory",
+    "price": "1654.49",
+    "description": "Modern Charging Cable 085 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00086",
+    "name": "Studio Charging Cable 086",
+    "category": "accessory",
+    "price": "974.95",
+    "description": "Studio Charging Cable 086 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00087",
+    "name": "Pocket Desk 087",
+    "category": "table",
+    "price": "1125.49",
+    "description": "Pocket Desk 087 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00088",
+    "name": "Classic Reader's Edition 088",
+    "category": "book",
+    "price": "1640.00",
+    "description": "Classic Reader's Edition 088 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00089",
+    "name": "Urban Charging Cable 089",
+    "category": "accessory",
+    "price": "288.99",
+    "description": "Urban Charging Cable 089 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00090",
+    "name": "Everyday Desk 090",
+    "category": "table",
+    "price": "60.95",
+    "description": "Everyday Desk 090 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00091",
+    "name": "Field Desk 091",
+    "category": "table",
+    "price": "1029.49",
+    "description": "Field Desk 091 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00092",
+    "name": "Heritage Charging Cable 092",
+    "category": "accessory",
+    "price": "534.25",
+    "description": "Heritage Charging Cable 092 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00093",
+    "name": "Deluxe Handset 093",
+    "category": "phone",
+    "price": "127.95",
+    "description": "Deluxe Handset 093 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00094",
+    "name": "Travel Handset 094",
+    "category": "phone",
+    "price": "1197.25",
+    "description": "Travel Handset 094 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00095",
+    "name": "Pocket Handset 095",
+    "category": "phone",
+    "price": "270.25",
+    "description": "Pocket Handset 095 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00096",
+    "name": "Pocket Desk 096",
+    "category": "table",
+    "price": "1048.00",
+    "description": "Pocket Desk 096 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00097",
+    "name": "Deluxe Handset 097",
+    "category": "phone",
+    "price": "1249.00",
+    "description": "Deluxe Handset 097 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00098",
+    "name": "Deluxe Desk 098",
+    "category": "table",
+    "price": "292.99",
+    "description": "Deluxe Desk 098 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00099",
+    "name": "Urban Charging Cable 099",
+    "category": "accessory",
+    "price": "249.25",
+    "description": "Urban Charging Cable 099 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00100",
+    "name": "Heritage Reader's Edition 100",
+    "category": "book",
+    "price": "1400.25",
+    "description": "Heritage Reader's Edition 100 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00101",
+    "name": "Pocket Charging Cable 101",
+    "category": "accessory",
+    "price": "991.00",
+    "description": "Pocket Charging Cable 101 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00102",
+    "name": "Classic Charging Cable 102",
+    "category": "accessory",
+    "price": "511.49",
+    "description": "Classic Charging Cable 102 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00103",
+    "name": "Classic Notebook 14 103",
+    "category": "laptop",
+    "price": "1584.00",
+    "description": "Classic Notebook 14 103 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00104",
+    "name": "Modern Charging Cable 104",
+    "category": "accessory",
+    "price": "1153.00",
+    "description": "Modern Charging Cable 104 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00105",
+    "name": "Modern Reader's Edition 105",
+    "category": "book",
+    "price": "669.25",
+    "description": "Modern Reader's Edition 105 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00106",
+    "name": "Studio Charging Cable 106",
+    "category": "accessory",
+    "price": "1051.49",
+    "description": "Studio Charging Cable 106 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00107",
+    "name": "Field Gift Card 107",
+    "category": "other",
+    "price": "929.25",
+    "description": "Field Gift Card 107 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00108",
+    "name": "Modern Charging Cable 108",
+    "category": "accessory",
+    "price": "1042.49",
+    "description": "Modern Charging Cable 108 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00109",
+    "name": "Pocket Gift Card 109",
+    "category": "other",
+    "price": "1798.95",
+    "description": "Pocket Gift Card 109 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00110",
+    "name": "Everyday Charging Cable 110",
+    "category": "accessory",
+    "price": "1723.99",
+    "description": "Everyday Charging Cable 110 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00111",
+    "name": "Lightweight Desk 111",
+    "category": "table",
+    "price": "252.99",
+    "description": "Lightweight Desk 111 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00112",
+    "name": "Heritage Handset 112",
+    "category": "phone",
+    "price": "151.49",
+    "description": "Heritage Handset 112 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00113",
+    "name": "Compact Handset 113",
+    "category": "phone",
+    "price": "438.95",
+    "description": "Compact Handset 113 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00114",
+    "name": "Deluxe Reader's Edition 114",
+    "category": "book",
+    "price": "1469.95",
+    "description": "Deluxe Reader's Edition 114 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00115",
+    "name": "Field Desk 115",
+    "category": "table",
+    "price": "284.99",
+    "description": "Field Desk 115 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00116",
+    "name": "Urban Desk 116",
+    "category": "table",
+    "price": "195.99",
+    "description": "Urban Desk 116 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00117",
+    "name": "Deluxe Handset 117",
+    "category": "phone",
+    "price": "1370.49",
+    "description": "Deluxe Handset 117 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00118",
+    "name": "Urban Desk 118",
+    "category": "table",
+    "price": "886.25",
+    "description": "Urban Desk 118 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00119",
+    "name": "Heritage Handset 119",
+    "category": "phone",
+    "price": "865.49",
+    "description": "Heritage Handset 119 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00120",
+    "name": "Heritage Notebook 14 120",
+    "category": "laptop",
+    "price": "191.95",
+    "description": "Heritage Notebook 14 120 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00121",
+    "name": "Heritage Reader's Edition 121",
+    "category": "book",
+    "price": "1137.99",
+    "description": "Heritage Reader's Edition 121 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00122",
+    "name": "Urban Handset 122",
+    "category": "phone",
+    "price": "40.99",
+    "description": "Urban Handset 122 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00123",
+    "name": "Pocket Notebook 14 123",
+    "category": "laptop",
+    "price": "1280.95",
+    "description": "Pocket Notebook 14 123 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00124",
+    "name": "Compact Charging Cable 124",
+    "category": "accessory",
+    "price": "234.49",
+    "description": "Compact Charging Cable 124 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00125",
+    "name": "Compact Reader's Edition 125",
+    "category": "book",
+    "price": "546.95",
+    "description": "Compact Reader's Edition 125 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00126",
+    "name": "Deluxe Reader's Edition 126",
+    "category": "book",
+    "price": "556.49",
+    "description": "Deluxe Reader's Edition 126 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00127",
+    "name": "Travel Handset 127",
+    "category": "phone",
+    "price": "1680.95",
+    "description": "Travel Handset 127 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00128",
+    "name": "Deluxe Handset 128",
+    "category": "phone",
+    "price": "1101.25",
+    "description": "Deluxe Handset 128 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00129",
+    "name": "Modern Charging Cable 129",
+    "category": "accessory",
+    "price": "1437.95",
+    "description": "Modern Charging Cable 129 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00130",
+    "name": "Field Reader's Edition 130",
+    "category": "book",
+    "price": "120.49",
+    "description": "Field Reader's Edition 130 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00131",
+    "name": "Compact Handset 131",
+    "category": "phone",
+    "price": "553.00",
+    "description": "Compact Handset 131 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00132",
+    "name": "Compact Gift Card 132",
+    "category": "other",
+    "price": "1644.95",
+    "description": "Compact Gift Card 132 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00133",
+    "name": "Studio Reader's Edition 133",
+    "category": "book",
+    "price": "1756.49",
+    "description": "Studio Reader's Edition 133 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00134",
+    "name": "Field Reader's Edition 134",
+    "category": "book",
+    "price": "1769.00",
+    "description": "Field Reader's Edition 134 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00135",
+    "name": "Classic Handset 135",
+    "category": "phone",
+    "price": "697.25",
+    "description": "Classic Handset 135 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00136",
+    "name": "Field Handset 136",
+    "category": "phone",
+    "price": "1276.49",
+    "description": "Field Handset 136 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00137",
+    "name": "Pocket Reader's Edition 137",
+    "category": "book",
+    "price": "1456.49",
+    "description": "Pocket Reader's Edition 137 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00138",
+    "name": "Deluxe Reader's Edition 138",
+    "category": "book",
+    "price": "539.00",
+    "description": "Deluxe Reader's Edition 138 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00139",
+    "name": "Everyday Desk 139",
+    "category": "table",
+    "price": "641.95",
+    "description": "Everyday Desk 139 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00140",
+    "name": "Everyday Charging Cable 140",
+    "category": "accessory",
+    "price": "596.99",
+    "description": "Everyday Charging Cable 140 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00141",
+    "name": "Travel Charging Cable 141",
+    "category": "accessory",
+    "price": "367.95",
+    "description": "Travel Charging Cable 141 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00142",
+    "name": "Classic Notebook 14 142",
+    "category": "laptop",
+    "price": "515.00",
+    "description": "Classic Notebook 14 142 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00143",
+    "name": "Classic Reader's Edition 143",
+    "category": "book",
+    "price": "1504.25",
+    "description": "Classic Reader's Edition 143 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00144",
+    "name": "Everyday Charging Cable 144",
+    "category": "accessory",
+    "price": "1056.99",
+    "description": "Everyday Charging Cable 144 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00145",
+    "name": "Modern Desk 145",
+    "category": "table",
+    "price": "220.99",
+    "description": "Modern Desk 145 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00146",
+    "name": "Modern Gift Card 146",
+    "category": "other",
+    "price": "1121.99",
+    "description": "Modern Gift Card 146 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00147",
+    "name": "Field Charging Cable 147",
+    "category": "accessory",
+    "price": "1411.49",
+    "description": "Field Charging Cable 147 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00148",
+    "name": "Heritage Desk 148",
+    "category": "table",
+    "price": "409.49",
+    "description": "Heritage Desk 148 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00149",
+    "name": "Heritage Handset 149",
+    "category": "phone",
+    "price": "114.49",
+    "description": "Heritage Handset 149 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00150",
+    "name": "Compact Reader's Edition 150",
+    "category": "book",
+    "price": "1283.95",
+    "description": "Compact Reader's Edition 150 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00151",
+    "name": "Deluxe Handset 151",
+    "category": "phone",
+    "price": "116.00",
+    "description": "Deluxe Handset 151 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00152",
+    "name": "Lightweight Gift Card 152",
+    "category": "other",
+    "price": "1785.25",
+    "description": "Lightweight Gift Card 152 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00153",
+    "name": "Field Gift Card 153",
+    "category": "other",
+    "price": "1229.49",
+    "description": "Field Gift Card 153 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00154",
+    "name": "Field Gift Card 154",
+    "category": "other",
+    "price": "95.99",
+    "description": "Field Gift Card 154 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00155",
+    "name": "Deluxe Desk 155",
+    "category": "table",
+    "price": "553.99",
+    "description": "Deluxe Desk 155 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00156",
+    "name": "Field Reader's Edition 156",
+    "category": "book",
+    "price": "748.95",
+    "description": "Field Reader's Edition 156 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00157",
+    "name": "Heritage Charging Cable 157",
+    "category": "accessory",
+    "price": "503.00",
+    "description": "Heritage Charging Cable 157 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00158",
+    "name": "Everyday Notebook 14 158",
+    "category": "laptop",
+    "price": "733.49",
+    "description": "Everyday Notebook 14 158 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00159",
+    "name": "Heritage Reader's Edition 159",
+    "category": "book",
+    "price": "784.00",
+    "description": "Heritage Reader's Edition 159 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00160",
+    "name": "Field Handset 160",
+    "category": "phone",
+    "price": "1032.49",
+    "description": "Field Handset 160 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00161",
+    "name": "Pocket Desk 161",
+    "category": "table",
+    "price": "1592.00",
+    "description": "Pocket Desk 161 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00162",
+    "name": "Field Reader's Edition 162",
+    "category": "book",
+    "price": "1676.00",
+    "description": "Field Reader's Edition 162 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00163",
+    "name": "Lightweight Desk 163",
+    "category": "table",
+    "price": "1204.00",
+    "description": "Lightweight Desk 163 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00164",
+    "name": "Classic Handset 164",
+    "category": "phone",
+    "price": "616.95",
+    "description": "Classic Handset 164 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00165",
+    "name": "Everyday Gift Card 165",
+    "category": "other",
+    "price": "176.25",
+    "description": "Everyday Gift Card 165 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00166",
+    "name": "Deluxe Charging Cable 166",
+    "category": "accessory",
+    "price": "1349.25",
+    "description": "Deluxe Charging Cable 166 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00167",
+    "name": "Heritage Handset 167",
+    "category": "phone",
+    "price": "1478.99",
+    "description": "Heritage Handset 167 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00168",
+    "name": "Field Desk 168",
+    "category": "table",
+    "price": "1486.25",
+    "description": "Field Desk 168 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00169",
+    "name": "Deluxe Gift Card 169",
+    "category": "other",
+    "price": "92.25",
+    "description": "Deluxe Gift Card 169 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00170",
+    "name": "Lightweight Gift Card 170",
+    "category": "other",
+    "price": "1505.25",
+    "description": "Lightweight Gift Card 170 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00171",
+    "name": "Pocket Desk 171",
+    "category": "table",
+    "price": "1544.25",
+    "description": "Pocket Desk 171 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00172",
+    "name": "Classic Charging Cable 172",
+    "category": "accessory",
+    "price": "1695.25",
+    "description": "Classic Charging Cable 172 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00173",
+    "name": "Travel Gift Card 173",
+    "category": "other",
+    "price": "1422.49",
+    "description": "Travel Gift Card 173 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00174",
+    "name": "Classic Reader's Edition 174",
+    "category": "book",
+    "price": "88.49",
+    "description": "Classic Reader's Edition 174 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00175",
+    "name": "Heritage Gift Card 175",
+    "category": "other",
+    "price": "217.99",
+    "description": "Heritage Gift Card 175 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00176",
+    "name": "Pocket Handset 176",
+    "category": "phone",
+    "price": "106.00",
+    "description": "Pocket Handset 176 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00177",
+    "name": "Pocket Gift Card 177",
+    "category": "other",
+    "price": "1397.49",
+    "description": "Pocket Gift Card 177 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00178",
+    "name": "Field Handset 178",
+    "category": "phone",
+    "price": "9.99",
+    "description": "Field Handset 178 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00179",
+    "name": "Urban Reader's Edition 179",
+    "category": "book",
+    "price": "1033.25",
+    "description": "Urban Reader's Edition 179 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00180",
+    "name": "Travel Reader's Edition 180",
+    "category": "book",
+    "price": "1080.00",
+    "description": "Travel Reader's Edition 180 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00181",
+    "name": "Urban Gift Card 181",
+    "category": "other",
+    "price": "973.95",
+    "description": "Urban Gift Card 181 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00182",
+    "name": "Field Reader's Edition 182",
+    "category": "book",
+    "price": "483.49",
+    "description": "Field Reader's Edition 182 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00183",
+    "name": "Urban Desk 183",
+    "category": "table",
+    "price": "1334.99",
+    "description": "Urban Desk 183 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00184",
+    "name": "Lightweight Handset 184",
+    "category": "phone",
+    "price": "160.99",
+    "description": "Lightweight Handset 184 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00185",
+    "name": "Field Gift Card 185",
+    "category": "other",
+    "price": "1573.00",
+    "description": "Field Gift Card 185 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00186",
+    "name": "Travel Charging Cable 186",
+    "category": "accessory",
+    "price": "1319.49",
+    "description": "Travel Charging Cable 186 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00187",
+    "name": "Studio Reader's Edition 187",
+    "category": "book",
+    "price": "304.95",
+    "description": "Studio Reader's Edition 187 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00188",
+    "name": "Travel Notebook 14 188",
+    "category": "laptop",
+    "price": "1525.95",
+    "description": "Travel Notebook 14 188 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00189",
+    "name": "Studio Charging Cable 189",
+    "category": "accessory",
+    "price": "276.00",
+    "description": "Studio Charging Cable 189 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00190",
+    "name": "Classic Handset 190",
+    "category": "phone",
+    "price": "997.95",
+    "description": "Classic Handset 190 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00191",
+    "name": "Compact Gift Card 191",
+    "category": "other",
+    "price": "1420.49",
+    "description": "Compact Gift Card 191 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00192",
+    "name": "Modern Gift Card 192",
+    "category": "other",
+    "price": "598.25",
+    "description": "Modern Gift Card 192 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00193",
+    "name": "Modern Notebook 14 193",
+    "category": "laptop",
+    "price": "957.99",
+    "description": "Modern Notebook 14 193 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00194",
+    "name": "Pocket Reader's Edition 194",
+    "category": "book",
+    "price": "411.95",
+    "description": "Pocket Reader's Edition 194 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00195",
+    "name": "Modern Reader's Edition 195",
+    "category": "book",
+    "price": "38.95",
+    "description": "Modern Reader's Edition 195 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00196",
+    "name": "Compact Handset 196",
+    "category": "phone",
+    "price": "1682.25",
+    "description": "Compact Handset 196 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00197",
+    "name": "Field Handset 197",
+    "category": "phone",
+    "price": "795.49",
+    "description": "Field Handset 197 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00198",
+    "name": "Compact Desk 198",
+    "category": "table",
+    "price": "1193.00",
+    "description": "Compact Desk 198 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00199",
+    "name": "Urban Desk 199",
+    "category": "table",
+    "price": "1076.95",
+    "description": "Urban Desk 199 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00200",
+    "name": "Deluxe Notebook 14 200",
+    "category": "laptop",
+    "price": "1238.25",
+    "description": "Deluxe Notebook 14 200 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00201",
+    "name": "Compact Notebook 14 201",
+    "category": "laptop",
+    "price": "1443.95",
+    "description": "Compact Notebook 14 201 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00202",
+    "name": "Modern Desk 202",
+    "category": "table",
+    "price": "1797.99",
+    "description": "Modern Desk 202 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00203",
+    "name": "Classic Handset 203",
+    "category": "phone",
+    "price": "328.00",
+    "description": "Classic Handset 203 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00204",
+    "name": "Travel Handset 204",
+    "category": "phone",
+    "price": "926.99",
+    "description": "Travel Handset 204 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00205",
+    "name": "Urban Notebook 14 205",
+    "category": "laptop",
+    "price": "291.99",
+    "description": "Urban Notebook 14 205 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00206",
+    "name": "Lightweight Notebook 14 206",
+    "category": "laptop",
+    "price": "650.00",
+    "description": "Lightweight Notebook 14 206 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00207",
+    "name": "Classic Notebook 14 207",
+    "category": "laptop",
+    "price": "667.95",
+    "description": "Classic Notebook 14 207 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00208",
+    "name": "Compact Handset 208",
+    "category": "phone",
+    "price": "403.00",
+    "description": "Compact Handset 208 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00209",
+    "name": "Field Gift Card 209",
+    "category": "other",
+    "price": "521.95",
+    "description": "Field Gift Card 209 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00210",
+    "name": "Lightweight Reader's Edition 210",
+    "category": "book",
+    "price": "802.25",
+    "description": "Lightweight Reader's Edition 210 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00211",
+    "name": "Heritage Reader's Edition 211",
+    "category": "book",
+    "price": "879.95",
+    "description": "Heritage Reader's Edition 211 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00212",
+    "name": "Field Reader's Edition 212",
+    "category": "book",
+    "price": "211.00",
+    "description": "Field Reader's Edition 212 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00213",
+    "name": "Field Gift Card 213",
+    "category": "other",
+    "price": "1303.49",
+    "description": "Field Gift Card 213 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00214",
+    "name": "Field Desk 214",
+    "category": "table",
+    "price": "896.25",
+    "description": "Field Desk 214 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00215",
+    "name": "Everyday Notebook 14 215",
+    "category": "laptop",
+    "price": "1586.95",
+    "description": "Everyday Notebook 14 215 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00216",
+    "name": "Classic Handset 216",
+    "category": "phone",
+    "price": "1665.99",
+    "description": "Classic Handset 216 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00217",
+    "name": "Pocket Charging Cable 217",
+    "category": "accessory",
+    "price": "419.00",
+    "description": "Pocket Charging Cable 217 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00218",
+    "name": "Urban Reader's Edition 218",
+    "category": "book",
+    "price": "844.99",
+    "description": "Urban Reader's Edition 218 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00219",
+    "name": "Deluxe Charging Cable 219",
+    "category": "accessory",
+    "price": "1322.95",
+    "description": "Deluxe Charging Cable 219 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00220",
+    "name": "Classic Handset 220",
+    "category": "phone",
+    "price": "1129.49",
+    "description": "Classic Handset 220 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00221",
+    "name": "Modern Desk 221",
+    "category": "table",
+    "price": "852.95",
+    "description": "Modern Desk 221 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00222",
+    "name": "Field Notebook 14 222",
+    "category": "laptop",
+    "price": "526.95",
+    "description": "Field Notebook 14 222 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00223",
+    "name": "Travel Handset 223",
+    "category": "phone",
+    "price": "491.95",
+    "description": "Travel Handset 223 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00224",
+    "name": "Pocket Handset 224",
+    "category": "phone",
+    "price": "1372.99",
+    "description": "Pocket Handset 224 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00225",
+    "name": "Deluxe Reader's Edition 225",
+    "category": "book",
+    "price": "1320.49",
+    "description": "Deluxe Reader's Edition 225 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00226",
+    "name": "Everyday Reader's Edition 226",
+    "category": "book",
+    "price": "1028.99",
+    "description": "Everyday Reader's Edition 226 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00227",
+    "name": "Everyday Charging Cable 227",
+    "category": "accessory",
+    "price": "930.95",
+    "description": "Everyday Charging Cable 227 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00228",
+    "name": "Lightweight Handset 228",
+    "category": "phone",
+    "price": "288.25",
+    "description": "Lightweight Handset 228 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00229",
+    "name": "Everyday Desk 229",
+    "category": "table",
+    "price": "188.49",
+    "description": "Everyday Desk 229 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00230",
+    "name": "Pocket Notebook 14 230",
+    "category": "laptop",
+    "price": "189.95",
+    "description": "Pocket Notebook 14 230 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00231",
+    "name": "Heritage Desk 231",
+    "category": "table",
+    "price": "532.25",
+    "description": "Heritage Desk 231 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00232",
+    "name": "Classic Desk 232",
+    "category": "table",
+    "price": "1538.99",
+    "description": "Classic Desk 232 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00233",
+    "name": "Lightweight Handset 233",
+    "category": "phone",
+    "price": "1530.25",
+    "description": "Lightweight Handset 233 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00234",
+    "name": "Lightweight Desk 234",
+    "category": "table",
+    "price": "556.95",
+    "description": "Lightweight Desk 234 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00235",
+    "name": "Modern Reader's Edition 235",
+    "category": "book",
+    "price": "571.25",
+    "description": "Modern Reader's Edition 235 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00236",
+    "name": "Deluxe Notebook 14 236",
+    "category": "laptop",
+    "price": "1409.25",
+    "description": "Deluxe Notebook 14 236 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00237",
+    "name": "Travel Charging Cable 237",
+    "category": "accessory",
+    "price": "1621.49",
+    "description": "Travel Charging Cable 237 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00238",
+    "name": "Field Reader's Edition 238",
+    "category": "book",
+    "price": "511.99",
+    "description": "Field Reader's Edition 238 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00239",
+    "name": "Travel Handset 239",
+    "category": "phone",
+    "price": "916.99",
+    "description": "Travel Handset 239 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00240",
+    "name": "Classic Notebook 14 240",
+    "category": "laptop",
+    "price": "263.00",
+    "description": "Classic Notebook 14 240 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00241",
+    "name": "Urban Handset 241",
+    "category": "phone",
+    "price": "1567.99",
+    "description": "Urban Handset 241 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00242",
+    "name": "Modern Charging Cable 242",
+    "category": "accessory",
+    "price": "3.00",
+    "description": "Modern Charging Cable 242 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00243",
+    "name": "Pocket Handset 243",
+    "category": "phone",
+    "price": "1754.99",
+    "description": "Pocket Handset 243 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00244",
+    "name": "Everyday Handset 244",
+    "category": "phone",
+    "price": "1606.00",
+    "description": "Everyday Handset 244 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00245",
+    "name": "Deluxe Desk 245",
+    "category": "table",
+    "price": "314.25",
+    "description": "Deluxe Desk 245 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00246",
+    "name": "Compact Gift Card 246",
+    "category": "other",
+    "price": "1693.99",
+    "description": "Compact Gift Card 246 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00247",
+    "name": "Pocket Reader's Edition 247",
+    "category": "book",
+    "price": "1594.00",
+    "description": "Pocket Reader's Edition 247 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00248",
+    "name": "Deluxe Reader's Edition 248",
+    "category": "book",
+    "price": "479.25",
+    "description": "Deluxe Reader's Edition 248 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00249",
+    "name": "Travel Reader's Edition 249",
+    "category": "book",
+    "price": "1467.95",
+    "description": "Travel Reader's Edition 249 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00250",
+    "name": "Travel Desk 250",
+    "category": "table",
+    "price": "518.25",
+    "description": "Travel Desk 250 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00251",
+    "name": "Lightweight Gift Card 251",
+    "category": "other",
+    "price": "1433.00",
+    "description": "Lightweight Gift Card 251 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00252",
+    "name": "Compact Reader's Edition 252",
+    "category": "book",
+    "price": "618.25",
+    "description": "Compact Reader's Edition 252 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00253",
+    "name": "Everyday Charging Cable 253",
+    "category": "accessory",
+    "price": "797.95",
+    "description": "Everyday Charging Cable 253 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00254",
+    "name": "Studio Desk 254",
+    "category": "table",
+    "price": "5.00",
+    "description": "Studio Desk 254 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00255",
+    "name": "Field Charging Cable 255",
+    "category": "accessory",
+    "price": "946.95",
+    "description": "Field Charging Cable 255 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00256",
+    "name": "Travel Notebook 14 256",
+    "category": "laptop",
+    "price": "1722.49",
+    "description": "Travel Notebook 14 256 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00257",
+    "name": "Pocket Handset 257",
+    "category": "phone",
+    "price": "483.25",
+    "description": "Pocket Handset 257 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00258",
+    "name": "Classic Desk 258",
+    "category": "table",
+    "price": "846.95",
+    "description": "Classic Desk 258 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00259",
+    "name": "Classic Reader's Edition 259",
+    "category": "book",
+    "price": "400.99",
+    "description": "Classic Reader's Edition 259 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00260",
+    "name": "Travel Gift Card 260",
+    "category": "other",
+    "price": "863.00",
+    "description": "Travel Gift Card 260 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00261",
+    "name": "Everyday Notebook 14 261",
+    "category": "laptop",
+    "price": "1369.99",
+    "description": "Everyday Notebook 14 261 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00262",
+    "name": "Everyday Notebook 14 262",
+    "category": "laptop",
+    "price": "1012.00",
+    "description": "Everyday Notebook 14 262 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00263",
+    "name": "Heritage Gift Card 263",
+    "category": "other",
+    "price": "1474.99",
+    "description": "Heritage Gift Card 263 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00264",
+    "name": "Travel Notebook 14 264",
+    "category": "laptop",
+    "price": "814.49",
+    "description": "Travel Notebook 14 264 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00265",
+    "name": "Field Reader's Edition 265",
+    "category": "book",
+    "price": "1516.25",
+    "description": "Field Reader's Edition 265 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00266",
+    "name": "Everyday Reader's Edition 266",
+    "category": "book",
+    "price": "1018.49",
+    "description": "Everyday Reader's Edition 266 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00267",
+    "name": "Everyday Notebook 14 267",
+    "category": "laptop",
+    "price": "475.99",
+    "description": "Everyday Notebook 14 267 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00268",
+    "name": "Field Desk 268",
+    "category": "table",
+    "price": "1560.95",
+    "description": "Field Desk 268 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00269",
+    "name": "Studio Reader's Edition 269",
+    "category": "book",
+    "price": "1018.25",
+    "description": "Studio Reader's Edition 269 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00270",
+    "name": "Everyday Desk 270",
+    "category": "table",
+    "price": "996.99",
+    "description": "Everyday Desk 270 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00271",
+    "name": "Classic Gift Card 271",
+    "category": "other",
+    "price": "1221.49",
+    "description": "Classic Gift Card 271 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00272",
+    "name": "Classic Handset 272",
+    "category": "phone",
+    "price": "439.00",
+    "description": "Classic Handset 272 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00273",
+    "name": "Deluxe Charging Cable 273",
+    "category": "accessory",
+    "price": "853.00",
+    "description": "Deluxe Charging Cable 273 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00274",
+    "name": "Classic Gift Card 274",
+    "category": "other",
+    "price": "380.99",
+    "description": "Classic Gift Card 274 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00275",
+    "name": "Urban Handset 275",
+    "category": "phone",
+    "price": "646.00",
+    "description": "Urban Handset 275 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00276",
+    "name": "Deluxe Reader's Edition 276",
+    "category": "book",
+    "price": "677.49",
+    "description": "Deluxe Reader's Edition 276 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00277",
+    "name": "Travel Desk 277",
+    "category": "table",
+    "price": "1077.99",
+    "description": "Travel Desk 277 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00278",
+    "name": "Field Reader's Edition 278",
+    "category": "book",
+    "price": "1363.99",
+    "description": "Field Reader's Edition 278 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00279",
+    "name": "Heritage Notebook 14 279",
+    "category": "laptop",
+    "price": "909.49",
+    "description": "Heritage Notebook 14 279 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00280",
+    "name": "Classic Reader's Edition 280",
+    "category": "book",
+    "price": "163.95",
+    "description": "Classic Reader's Edition 280 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00281",
+    "name": "Heritage Reader's Edition 281",
+    "category": "book",
+    "price": "863.00",
+    "description": "Heritage Reader's Edition 281 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00282",
+    "name": "Everyday Charging Cable 282",
+    "category": "accessory",
+    "price": "781.95",
+    "description": "Everyday Charging Cable 282 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00283",
+    "name": "Lightweight Notebook 14 283",
+    "category": "laptop",
+    "price": "182.00",
+    "description": "Lightweight Notebook 14 283 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00284",
+    "name": "Modern Gift Card 284",
+    "category": "other",
+    "price": "403.95",
+    "description": "Modern Gift Card 284 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00285",
+    "name": "Modern Charging Cable 285",
+    "category": "accessory",
+    "price": "398.95",
+    "description": "Modern Charging Cable 285 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00286",
+    "name": "Urban Notebook 14 286",
+    "category": "laptop",
+    "price": "974.00",
+    "description": "Urban Notebook 14 286 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00287",
+    "name": "Lightweight Gift Card 287",
+    "category": "other",
+    "price": "510.99",
+    "description": "Lightweight Gift Card 287 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00288",
+    "name": "Lightweight Reader's Edition 288",
+    "category": "book",
+    "price": "74.99",
+    "description": "Lightweight Reader's Edition 288 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00289",
+    "name": "Classic Reader's Edition 289",
+    "category": "book",
+    "price": "529.49",
+    "description": "Classic Reader's Edition 289 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00290",
+    "name": "Compact Gift Card 290",
+    "category": "other",
+    "price": "1243.95",
+    "description": "Compact Gift Card 290 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00291",
+    "name": "Field Notebook 14 291",
+    "category": "laptop",
+    "price": "689.25",
+    "description": "Field Notebook 14 291 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00292",
+    "name": "Field Reader's Edition 292",
+    "category": "book",
+    "price": "1531.95",
+    "description": "Field Reader's Edition 292 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00293",
+    "name": "Field Notebook 14 293",
+    "category": "laptop",
+    "price": "10.25",
+    "description": "Field Notebook 14 293 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00294",
+    "name": "Compact Gift Card 294",
+    "category": "other",
+    "price": "52.49",
+    "description": "Compact Gift Card 294 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00295",
+    "name": "Modern Reader's Edition 295",
+    "category": "book",
+    "price": "1468.99",
+    "description": "Modern Reader's Edition 295 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00296",
+    "name": "Field Handset 296",
+    "category": "phone",
+    "price": "883.99",
+    "description": "Field Handset 296 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00297",
+    "name": "Modern Desk 297",
+    "category": "table",
+    "price": "377.00",
+    "description": "Modern Desk 297 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00298",
+    "name": "Field Gift Card 298",
+    "category": "other",
+    "price": "1688.49",
+    "description": "Field Gift Card 298 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00299",
+    "name": "Everyday Charging Cable 299",
+    "category": "accessory",
+    "price": "674.95",
+    "description": "Everyday Charging Cable 299 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00300",
+    "name": "Heritage Handset 300",
+    "category": "phone",
+    "price": "1608.25",
+    "description": "Heritage Handset 300 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00301",
+    "name": "Pocket Reader's Edition 301",
+    "category": "book",
+    "price": "407.99",
+    "description": "Pocket Reader's Edition 301 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00302",
+    "name": "Everyday Desk 302",
+    "category": "table",
+    "price": "838.00",
+    "description": "Everyday Desk 302 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00303",
+    "name": "Classic Gift Card 303",
+    "category": "other",
+    "price": "989.25",
+    "description": "Classic Gift Card 303 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00304",
+    "name": "Heritage Charging Cable 304",
+    "category": "accessory",
+    "price": "332.99",
+    "description": "Heritage Charging Cable 304 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00305",
+    "name": "Compact Reader's Edition 305",
+    "category": "book",
+    "price": "545.25",
+    "description": "Compact Reader's Edition 305 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00306",
+    "name": "Everyday Reader's Edition 306",
+    "category": "book",
+    "price": "200.99",
+    "description": "Everyday Reader's Edition 306 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00307",
+    "name": "Urban Handset 307",
+    "category": "phone",
+    "price": "918.49",
+    "description": "Urban Handset 307 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00308",
+    "name": "Deluxe Desk 308",
+    "category": "table",
+    "price": "856.99",
+    "description": "Deluxe Desk 308 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00309",
+    "name": "Travel Charging Cable 309",
+    "category": "accessory",
+    "price": "484.25",
+    "description": "Travel Charging Cable 309 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00310",
+    "name": "Compact Gift Card 310",
+    "category": "other",
+    "price": "1599.95",
+    "description": "Compact Gift Card 310 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00311",
+    "name": "Field Notebook 14 311",
+    "category": "laptop",
+    "price": "1163.95",
+    "description": "Field Notebook 14 311 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00312",
+    "name": "Field Notebook 14 312",
+    "category": "laptop",
+    "price": "1514.95",
+    "description": "Field Notebook 14 312 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00313",
+    "name": "Modern Desk 313",
+    "category": "table",
+    "price": "509.49",
+    "description": "Modern Desk 313 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00314",
+    "name": "Everyday Desk 314",
+    "category": "table",
+    "price": "317.95",
+    "description": "Everyday Desk 314 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00315",
+    "name": "Everyday Charging Cable 315",
+    "category": "accessory",
+    "price": "671.00",
+    "description": "Everyday Charging Cable 315 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00316",
+    "name": "Field Handset 316",
+    "category": "phone",
+    "price": "506.25",
+    "description": "Field Handset 316 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00317",
+    "name": "Everyday Charging Cable 317",
+    "category": "accessory",
+    "price": "1333.00",
+    "description": "Everyday Charging Cable 317 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00318",
+    "name": "Modern Gift Card 318",
+    "category": "other",
+    "price": "78.00",
+    "description": "Modern Gift Card 318 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00319",
+    "name": "Modern Reader's Edition 319",
+    "category": "book",
+    "price": "1680.49",
+    "description": "Modern Reader's Edition 319 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00320",
+    "name": "Heritage Handset 320",
+    "category": "phone",
+    "price": "85.95",
+    "description": "Heritage Handset 320 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00321",
+    "name": "Compact Desk 321",
+    "category": "table",
+    "price": "106.49",
+    "description": "Compact Desk 321 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00322",
+    "name": "Studio Charging Cable 322",
+    "category": "accessory",
+    "price": "400.00",
+    "description": "Studio Charging Cable 322 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00323",
+    "name": "Pocket Notebook 14 323",
+    "category": "laptop",
+    "price": "1776.49",
+    "description": "Pocket Notebook 14 323 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00324",
+    "name": "Studio Handset 324",
+    "category": "phone",
+    "price": "535.00",
+    "description": "Studio Handset 324 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00325",
+    "name": "Travel Reader's Edition 325",
+    "category": "book",
+    "price": "1223.25",
+    "description": "Travel Reader's Edition 325 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00326",
+    "name": "Everyday Notebook 14 326",
+    "category": "laptop",
+    "price": "79.95",
+    "description": "Everyday Notebook 14 326 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00327",
+    "name": "Deluxe Notebook 14 327",
+    "category": "laptop",
+    "price": "93.49",
+    "description": "Deluxe Notebook 14 327 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00328",
+    "name": "Classic Notebook 14 328",
+    "category": "laptop",
+    "price": "1230.49",
+    "description": "Classic Notebook 14 328 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00329",
+    "name": "Heritage Reader's Edition 329",
+    "category": "book",
+    "price": "840.95",
+    "description": "Heritage Reader's Edition 329 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00330",
+    "name": "Studio Desk 330",
+    "category": "table",
+    "price": "642.00",
+    "description": "Studio Desk 330 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00331",
+    "name": "Classic Desk 331",
+    "category": "table",
+    "price": "1631.99",
+    "description": "Classic Desk 331 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00332",
+    "name": "Modern Charging Cable 332",
+    "category": "accessory",
+    "price": "132.99",
+    "description": "Modern Charging Cable 332 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00333",
+    "name": "Lightweight Reader's Edition 333",
+    "category": "book",
+    "price": "1362.25",
+    "description": "Lightweight Reader's Edition 333 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00334",
+    "name": "Travel Desk 334",
+    "category": "table",
+    "price": "1096.00",
+    "description": "Travel Desk 334 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00335",
+    "name": "Deluxe Gift Card 335",
+    "category": "other",
+    "price": "817.95",
+    "description": "Deluxe Gift Card 335 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00336",
+    "name": "Field Handset 336",
+    "category": "phone",
+    "price": "1370.95",
+    "description": "Field Handset 336 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00337",
+    "name": "Classic Handset 337",
+    "category": "phone",
+    "price": "642.25",
+    "description": "Classic Handset 337 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00338",
+    "name": "Lightweight Notebook 14 338",
+    "category": "laptop",
+    "price": "855.00",
+    "description": "Lightweight Notebook 14 338 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00339",
+    "name": "Travel Notebook 14 339",
+    "category": "laptop",
+    "price": "406.99",
+    "description": "Travel Notebook 14 339 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00340",
+    "name": "Lightweight Gift Card 340",
+    "category": "other",
+    "price": "420.00",
+    "description": "Lightweight Gift Card 340 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00341",
+    "name": "Deluxe Handset 341",
+    "category": "phone",
+    "price": "870.00",
+    "description": "Deluxe Handset 341 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00342",
+    "name": "Lightweight Reader's Edition 342",
+    "category": "book",
+    "price": "1186.95",
+    "description": "Lightweight Reader's Edition 342 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00343",
+    "name": "Deluxe Handset 343",
+    "category": "phone",
+    "price": "269.00",
+    "description": "Deluxe Handset 343 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00344",
+    "name": "Pocket Reader's Edition 344",
+    "category": "book",
+    "price": "294.99",
+    "description": "Pocket Reader's Edition 344 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00345",
+    "name": "Studio Reader's Edition 345",
+    "category": "book",
+    "price": "1277.95",
+    "description": "Studio Reader's Edition 345 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00346",
+    "name": "Pocket Gift Card 346",
+    "category": "other",
+    "price": "354.49",
+    "description": "Pocket Gift Card 346 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00347",
+    "name": "Field Notebook 14 347",
+    "category": "laptop",
+    "price": "334.25",
+    "description": "Field Notebook 14 347 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00348",
+    "name": "Compact Desk 348",
+    "category": "table",
+    "price": "225.99",
+    "description": "Compact Desk 348 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00349",
+    "name": "Everyday Handset 349",
+    "category": "phone",
+    "price": "620.49",
+    "description": "Everyday Handset 349 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00350",
+    "name": "Modern Reader's Edition 350",
+    "category": "book",
+    "price": "647.00",
+    "description": "Modern Reader's Edition 350 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00351",
+    "name": "Travel Charging Cable 351",
+    "category": "accessory",
+    "price": "797.00",
+    "description": "Travel Charging Cable 351 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00352",
+    "name": "Studio Gift Card 352",
+    "category": "other",
+    "price": "1412.49",
+    "description": "Studio Gift Card 352 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00353",
+    "name": "Everyday Gift Card 353",
+    "category": "other",
+    "price": "1274.99",
+    "description": "Everyday Gift Card 353 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00354",
+    "name": "Everyday Charging Cable 354",
+    "category": "accessory",
+    "price": "1701.99",
+    "description": "Everyday Charging Cable 354 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00355",
+    "name": "Studio Desk 355",
+    "category": "table",
+    "price": "449.00",
+    "description": "Studio Desk 355 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00356",
+    "name": "Pocket Handset 356",
+    "category": "phone",
+    "price": "323.99",
+    "description": "Pocket Handset 356 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00357",
+    "name": "Compact Notebook 14 357",
+    "category": "laptop",
+    "price": "309.49",
+    "description": "Compact Notebook 14 357 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00358",
+    "name": "Everyday Gift Card 358",
+    "category": "other",
+    "price": "87.25",
+    "description": "Everyday Gift Card 358 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00359",
+    "name": "Classic Gift Card 359",
+    "category": "other",
+    "price": "1370.95",
+    "description": "Classic Gift Card 359 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00360",
+    "name": "Lightweight Reader's Edition 360",
+    "category": "book",
+    "price": "1230.99",
+    "description": "Lightweight Reader's Edition 360 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00361",
+    "name": "Travel Charging Cable 361",
+    "category": "accessory",
+    "price": "1596.95",
+    "description": "Travel Charging Cable 361 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00362",
+    "name": "Lightweight Gift Card 362",
+    "category": "other",
+    "price": "634.25",
+    "description": "Lightweight Gift Card 362 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00363",
+    "name": "Lightweight Desk 363",
+    "category": "table",
+    "price": "800.95",
+    "description": "Lightweight Desk 363 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00364",
+    "name": "Pocket Handset 364",
+    "category": "phone",
+    "price": "900.49",
+    "description": "Pocket Handset 364 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00365",
+    "name": "Classic Reader's Edition 365",
+    "category": "book",
+    "price": "1270.99",
+    "description": "Classic Reader's Edition 365 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00366",
+    "name": "Everyday Handset 366",
+    "category": "phone",
+    "price": "918.25",
+    "description": "Everyday Handset 366 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00367",
+    "name": "Deluxe Handset 367",
+    "category": "phone",
+    "price": "1662.99",
+    "description": "Deluxe Handset 367 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00368",
+    "name": "Compact Handset 368",
+    "category": "phone",
+    "price": "140.49",
+    "description": "Compact Handset 368 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00369",
+    "name": "Lightweight Notebook 14 369",
+    "category": "laptop",
+    "price": "751.00",
+    "description": "Lightweight Notebook 14 369 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00370",
+    "name": "Pocket Handset 370",
+    "category": "phone",
+    "price": "1047.00",
+    "description": "Pocket Handset 370 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00371",
+    "name": "Travel Reader's Edition 371",
+    "category": "book",
+    "price": "269.00",
+    "description": "Travel Reader's Edition 371 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00372",
+    "name": "Heritage Gift Card 372",
+    "category": "other",
+    "price": "1595.25",
+    "description": "Heritage Gift Card 372 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00373",
+    "name": "Classic Reader's Edition 373",
+    "category": "book",
+    "price": "1543.25",
+    "description": "Classic Reader's Edition 373 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00374",
+    "name": "Travel Handset 374",
+    "category": "phone",
+    "price": "1609.49",
+    "description": "Travel Handset 374 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00375",
+    "name": "Compact Reader's Edition 375",
+    "category": "book",
+    "price": "1260.00",
+    "description": "Compact Reader's Edition 375 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00376",
+    "name": "Deluxe Desk 376",
+    "category": "table",
+    "price": "1010.95",
+    "description": "Deluxe Desk 376 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00377",
+    "name": "Travel Desk 377",
+    "category": "table",
+    "price": "1617.49",
+    "description": "Travel Desk 377 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00378",
+    "name": "Heritage Reader's Edition 378",
+    "category": "book",
+    "price": "1253.95",
+    "description": "Heritage Reader's Edition 378 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00379",
+    "name": "Heritage Desk 379",
+    "category": "table",
+    "price": "1259.95",
+    "description": "Heritage Desk 379 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00380",
+    "name": "Deluxe Handset 380",
+    "category": "phone",
+    "price": "523.25",
+    "description": "Deluxe Handset 380 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00381",
+    "name": "Everyday Handset 381",
+    "category": "phone",
+    "price": "1215.95",
+    "description": "Everyday Handset 381 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00382",
+    "name": "Pocket Charging Cable 382",
+    "category": "accessory",
+    "price": "489.95",
+    "description": "Pocket Charging Cable 382 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00383",
+    "name": "Classic Notebook 14 383",
+    "category": "laptop",
+    "price": "410.49",
+    "description": "Classic Notebook 14 383 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00384",
+    "name": "Deluxe Handset 384",
+    "category": "phone",
+    "price": "1306.95",
+    "description": "Deluxe Handset 384 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00385",
+    "name": "Heritage Gift Card 385",
+    "category": "other",
+    "price": "774.49",
+    "description": "Heritage Gift Card 385 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00386",
+    "name": "Compact Notebook 14 386",
+    "category": "laptop",
+    "price": "1576.25",
+    "description": "Compact Notebook 14 386 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00387",
+    "name": "Travel Reader's Edition 387",
+    "category": "book",
+    "price": "1760.95",
+    "description": "Travel Reader's Edition 387 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00388",
+    "name": "Pocket Handset 388",
+    "category": "phone",
+    "price": "1070.25",
+    "description": "Pocket Handset 388 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00389",
+    "name": "Compact Gift Card 389",
+    "category": "other",
+    "price": "519.25",
+    "description": "Compact Gift Card 389 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00390",
+    "name": "Lightweight Gift Card 390",
+    "category": "other",
+    "price": "1514.95",
+    "description": "Lightweight Gift Card 390 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00391",
+    "name": "Lightweight Notebook 14 391",
+    "category": "laptop",
+    "price": "758.25",
+    "description": "Lightweight Notebook 14 391 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00392",
+    "name": "Heritage Desk 392",
+    "category": "table",
+    "price": "680.00",
+    "description": "Heritage Desk 392 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00393",
+    "name": "Everyday Handset 393",
+    "category": "phone",
+    "price": "364.25",
+    "description": "Everyday Handset 393 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00394",
+    "name": "Classic Gift Card 394",
+    "category": "other",
+    "price": "609.25",
+    "description": "Classic Gift Card 394 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00395",
+    "name": "Field Notebook 14 395",
+    "category": "laptop",
+    "price": "1312.25",
+    "description": "Field Notebook 14 395 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00396",
+    "name": "Heritage Gift Card 396",
+    "category": "other",
+    "price": "1504.00",
+    "description": "Heritage Gift Card 396 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00397",
+    "name": "Classic Gift Card 397",
+    "category": "other",
+    "price": "456.49",
+    "description": "Classic Gift Card 397 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00398",
+    "name": "Studio Notebook 14 398",
+    "category": "laptop",
+    "price": "1284.99",
+    "description": "Studio Notebook 14 398 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00399",
+    "name": "Pocket Handset 399",
+    "category": "phone",
+    "price": "748.00",
+    "description": "Pocket Handset 399 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00400",
+    "name": "Modern Desk 400",
+    "category": "table",
+    "price": "468.25",
+    "description": "Modern Desk 400 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00401",
+    "name": "Classic Gift Card 401",
+    "category": "other",
+    "price": "48.00",
+    "description": "Classic Gift Card 401 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00402",
+    "name": "Studio Reader's Edition 402",
+    "category": "book",
+    "price": "729.95",
+    "description": "Studio Reader's Edition 402 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00403",
+    "name": "Pocket Reader's Edition 403",
+    "category": "book",
+    "price": "734.25",
+    "description": "Pocket Reader's Edition 403 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00404",
+    "name": "Lightweight Desk 404",
+    "category": "table",
+    "price": "1198.95",
+    "description": "Lightweight Desk 404 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00405",
+    "name": "Deluxe Charging Cable 405",
+    "category": "accessory",
+    "price": "421.95",
+    "description": "Deluxe Charging Cable 405 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00406",
+    "name": "Modern Charging Cable 406",
+    "category": "accessory",
+    "price": "327.49",
+    "description": "Modern Charging Cable 406 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00407",
+    "name": "Everyday Reader's Edition 407",
+    "category": "book",
+    "price": "1451.49",
+    "description": "Everyday Reader's Edition 407 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00408",
+    "name": "Compact Handset 408",
+    "category": "phone",
+    "price": "133.49",
+    "description": "Compact Handset 408 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00409",
+    "name": "Field Gift Card 409",
+    "category": "other",
+    "price": "826.95",
+    "description": "Field Gift Card 409 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00410",
+    "name": "Classic Reader's Edition 410",
+    "category": "book",
+    "price": "1323.25",
+    "description": "Classic Reader's Edition 410 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00411",
+    "name": "Studio Notebook 14 411",
+    "category": "laptop",
+    "price": "1325.25",
+    "description": "Studio Notebook 14 411 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00412",
+    "name": "Studio Handset 412",
+    "category": "phone",
+    "price": "1063.99",
+    "description": "Studio Handset 412 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00413",
+    "name": "Deluxe Desk 413",
+    "category": "table",
+    "price": "3.00",
+    "description": "Deluxe Desk 413 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00414",
+    "name": "Pocket Reader's Edition 414",
+    "category": "book",
+    "price": "54.99",
+    "description": "Pocket Reader's Edition 414 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00415",
+    "name": "Everyday Desk 415",
+    "category": "table",
+    "price": "329.00",
+    "description": "Everyday Desk 415 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00416",
+    "name": "Classic Reader's Edition 416",
+    "category": "book",
+    "price": "1257.25",
+    "description": "Classic Reader's Edition 416 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00417",
+    "name": "Everyday Gift Card 417",
+    "category": "other",
+    "price": "294.99",
+    "description": "Everyday Gift Card 417 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00418",
+    "name": "Pocket Desk 418",
+    "category": "table",
+    "price": "1248.25",
+    "description": "Pocket Desk 418 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00419",
+    "name": "Travel Gift Card 419",
+    "category": "other",
+    "price": "853.25",
+    "description": "Travel Gift Card 419 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  },
+  {
+    "sku": "SKU-00420",
+    "name": "Pocket Desk 420",
+    "category": "table",
+    "price": "636.00",
+    "description": "Pocket Desk 420 for everyday use. Ships within two business days in recyclable packaging. Covered by a one-year limited warranty from the date of delivery."
+  }
+]
