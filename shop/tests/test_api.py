@@ -81,6 +81,16 @@ class CheckoutTests(APITestCase):
         self.assertEqual(self.client.get(f"/api/products/{self.product.pk}/").status_code, 200)
         self.assertEqual(self.client.get(f"/api/products/{hidden.pk}/").status_code, 404)
 
+    def test_catalog_filters_by_category(self):
+        Product.objects.create(name="Desk", category="table", price="90.00")
+        Product.objects.create(name="Old book", category="book", price="5.00", is_active=False)
+        self.client.force_authenticate(None)
+        books = self.client.get("/api/products/", {"category": "book"})
+        self.assertEqual(books.status_code, 200)
+        self.assertEqual([product["id"] for product in books.data["results"]], [self.product.pk])
+        self.assertEqual(self.client.get("/api/products/", {"category": "phone"}).data["results"], [])
+        self.assertEqual(len(self.client.get("/api/products/").data["results"]), 2)
+
     @patch("shop.services.stripe.StripeClient")
     @patch("shop.tasks.send_order_notification.delay")
     def test_checkout_uses_snapshots_and_server_prices(self, delay, stripe_client):

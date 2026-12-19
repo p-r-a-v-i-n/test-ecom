@@ -21,8 +21,14 @@ class RegisterView(generics.CreateAPIView):
 
 class ProductListView(generics.ListAPIView):
     permission_classes = [permissions.AllowAny]
-    queryset = Product.objects.filter(is_active=True)
     serializer_class = ProductSerializer
+
+    def get_queryset(self):
+        products = Product.objects.filter(is_active=True)
+        category = self.request.query_params.get("category")
+        if category is not None:
+            products = products.filter(category=category)
+        return products
 
 
 class ProductDetailView(generics.RetrieveAPIView):
