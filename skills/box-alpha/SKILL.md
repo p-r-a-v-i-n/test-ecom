@@ -1,6 +1,6 @@
 ---
 name: box-alpha
-description: burst 5
+description: round two 1
 ---
 # box-alpha
 A test skill for the DRU-1735 box run.
