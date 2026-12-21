@@ -1,5 +1,5 @@
 ---
 name: pr-review-house-rules
-description: a clash
+description: still a clash
 ---
 # clash
